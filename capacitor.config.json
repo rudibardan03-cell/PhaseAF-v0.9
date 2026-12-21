@@ -1,0 +1,7 @@
+{
+  "appId": "com.phaseaf.audio",
+  "appName": "PhaseAF",
+  "webDir": "www",
+  "backgroundColor": "#091423",
+  "server": { "androidScheme": "https" }
+}
