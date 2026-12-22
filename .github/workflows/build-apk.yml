@@ -1,4 +1,4 @@
-name: Build PhaseAF v0.10.1 APK
+name: Build PhaseAF v0.10.2 APK
 
 on:
   push:
@@ -32,6 +32,11 @@ jobs:
       - name: Patch Android project
         run: python3 ci/patch_android.py
 
+      - name: Pasang ikon
+        run: |
+          python3 -m pip install pillow
+          python3 ci/make_icons.py
+
       - name: Build debug APK
         working-directory: android
         run: |
@@ -41,5 +46,5 @@ jobs:
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: PhaseAF-v0.10.1-debug-apk
+          name: PhaseAF-v0.10.2-debug-apk
           path: android/app/build/outputs/apk/debug/app-debug.apk
