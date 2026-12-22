@@ -1,4 +1,4 @@
-name: Build PhaseAF v0.10 APK
+name: Build PhaseAF v0.10.1 APK
 
 on:
   push:
@@ -41,5 +41,5 @@ jobs:
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: PhaseAF-v0.10-debug-apk
+          name: PhaseAF-v0.10.1-debug-apk
           path: android/app/build/outputs/apk/debug/app-debug.apk
